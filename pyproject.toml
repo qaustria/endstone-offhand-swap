@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "endstone-offhand-swap"
-version = "0.1.0"
+version = "0.1.5"
 description = "Endstone plugin that swaps configured items into a player's offhand when they right-click."
 readme = "README.md"
 license = { file = "LICENSE" }
@@ -20,3 +20,6 @@ Homepage = "https://github.com/qAustria/endstone-offhand-swap"
 
 [project.entry-points."endstone"]
 offhand-swap = "endstone_offhand_swap:OffhandSwapPlugin"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/endstone_offhand_swap"]

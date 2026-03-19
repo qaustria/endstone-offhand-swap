@@ -1,35 +1,11 @@
 # Offhand Swap
 
-Offhand Swap lets players move allowed items into their offhand just by right-clicking.
+Offhand Swap does one thing: if a player right-clicks with an allowed item in their hand, that item moves into the offhand and whatever was in the offhand comes back.
 
-If the item in the player's main hand is allowed, the plugin swaps it with whatever is already in the offhand. The full item is moved without being changed. Custom names, enchantments, and NBT data remain the same.
+It works with right-click air and right-click block. Block clicks are cancelled after a successful swap by default so players do not place or use the item at the same time.
 
-By default, the plugin works on both right-click air and right-click block interactions. When a swap happens on a block click, the interaction is cancelled by default so the player does not also place or use the item by accident.
+There is also a small block-click debounce now. That is there to stop the rapid swap spam that can happen when somebody is looking at the ground and right-clicking. If you want it looser or tighter, change `block_interaction_debounce_ms` in `config.toml`. Setting it to `0` turns that off completely.
 
-## U-Light support
-
-If `u_dynamic_light` is enabled on the server, the plugin can also allow torch items in the offhand. That list is configurable.
-
-## Config
-
-The plugin creates a `config.toml` where you can control:
-
-- whether the original right-click should be cancelled after a successful swap
-- which items are allowed in the offhand
-- which extra items should become allowed when U-Light is enabled
-
-The default allowed items are:
-
-- shield
-- totem of undying
-- arrow
-- firework rocket
-- nautilus shell
-- map
-- filled map
-- compass
-- recovery compass
-
-## License
+You can change the allowed items in `config.toml`. If you want torches or anything else to work, just add them to `offhandable_items`.
 
 This project uses the MIT license.
