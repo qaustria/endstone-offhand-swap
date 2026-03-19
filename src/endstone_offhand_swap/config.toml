@@ -1,0 +1,19 @@
+cancel_interaction_after_swap = true
+
+offhandable_items = [
+  "minecraft:shield",
+  "minecraft:totem_of_undying",
+  "minecraft:arrow",
+  "minecraft:firework_rocket",
+  "minecraft:nautilus_shell",
+  "minecraft:map",
+  "minecraft:filled_map",
+  "minecraft:compass",
+  "minecraft:recovery_compass",
+]
+
+u_light_extra_items = [
+  "minecraft:torch",
+  "minecraft:soul_torch",
+  "minecraft:redstone_torch",
+]
